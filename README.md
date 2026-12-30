@@ -11,10 +11,10 @@ My goal for this repo is to build hands-on labs at the CCNP level. These labs wi
 
 ## Labs
 
-| Lab | Topic | Skills |
+| Lab # | Topic | Skills | Status |
 |------|------|---------|
-| Lab 1 | OSPF + BGP (Dual Stack) | Dynamic routing, IPv4/IPv6, and BGP peering |
-| Lab 2 | HSRP + ACLs + NAT | Redundancy and Security |
+| Lab 1 | OSPF + BGP (Dual Stack) | Dynamic routing, IPv4/IPv6, and BGP peering | Completed |
+| Lab 2 | HSRP + ACLs + NAT | Redundancy and Security | Completed |
 
 ### Automation
 I created a folder specifically for all my network automation projects to separate them from the conceptual CCNP concepts.
